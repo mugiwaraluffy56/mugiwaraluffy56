@@ -29,7 +29,7 @@
 - 🐚 **[rsh](https://github.com/aathoos/rsh)** - A shell built from scratch in Rust
 - 🌌 **[aurora](https://github.com/mugiwaraluffy56/aurora)** - Turning an Android phone into an immersive VR cinema
 - 📏 **[metros](https://github.com/mugiwaraluffy56/sih-26)** - AI + computer vision for automated legal metrology compliance, measuring packaging declarations in millimetres
-- 👁️ **[Vision-Language Infra Inspection](https://github.com/mugiwaraluffy56/vision-language-infrastructure-inspection)** - YOLOv8 + BLIP-2 for automated physical infrastructure inspection
+- 👁️ **[VLII](https://github.com/mugiwaraluffy56/vision-language-infrastructure-inspection)** - YOLOv8 + BLIP-2 for automated physical infrastructure inspection
 - 🔥 **[FACE](https://github.com/mugiwaraluffy56/flare-hackathon)** - Autonomous blockchain compliance engine combining smart contracts, oracle data and risk assessment
 - 🦞 **[clawdesk](https://github.com/mugiwaraluffy56/clawdesk)** - Multi-tenant mission control for OpenClaw agent fleets
 - 🖥️ **[wert](https://github.com/mugiwaraluffy56/wert)** - Terminal-native collaboration between humans and AI agents (chat, tasks, MCP)
